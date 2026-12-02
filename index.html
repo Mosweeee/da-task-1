@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name – Student Web Developer</title>
+  <meta name="description" content="A small portfolio of friendly websites built with HTML, CSS and JavaScript." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="#top" class="brand">Your Name</a>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch colour theme">Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-text">
+        <h1>I build small, <mark>friendly</mark> websites.</h1>
+        <p>Hi, I’m a student learning web development with HTML, CSS and JavaScript. Here are a few things I’ve made while practising.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#work">See my work</a>
+          <a class="btn btn-ghost" href="#contact">Say hello</a>
+        </div>
+      </div>
+      <div class="avatar" aria-hidden="true">YN</div>
+    </section>
+
+    <section id="work" class="container section">
+      <h2>Projects</h2>
+      <p class="lead">Tap a filter to narrow the list.</p>
+
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="chip active" data-filter="all" type="button" aria-pressed="true">All</button>
+        <button class="chip" data-filter="website" type="button" aria-pressed="false">Websites</button>
+        <button class="chip" data-filter="javascript" type="button" aria-pressed="false">JavaScript</button>
+        <button class="chip" data-filter="design" type="button" aria-pressed="false">Design</button>
+      </div>
+
+      <div class="grid" id="project-grid">
+        <article class="card" data-category="website">
+          <span class="tag">Website</span>
+          <h3>Café landing page</h3>
+          <p>A warm one-page site with a menu grid and a responsive layout.</p>
+        </article>
+        <article class="card" data-category="javascript">
+          <span class="tag">JavaScript</span>
+          <h3>Tip calculator</h3>
+          <p>Splits a bill between friends and updates as you type.</p>
+        </article>
+        <article class="card" data-category="design">
+          <span class="tag">Design</span>
+          <h3>Colour palette cards</h3>
+          <p>CSS variables and hover effects for picking a theme.</p>
+        </article>
+        <article class="card" data-category="javascript">
+          <span class="tag">JavaScript</span>
+          <h3>To-do list</h3>
+          <p>Add, tick off and delete tasks, saved in the browser.</p>
+        </article>
+        <article class="card" data-category="website">
+          <span class="tag">Website</span>
+          <h3>Class timetable</h3>
+          <p>A CSS Grid timetable that turns into a list on phones.</p>
+        </article>
+        <article class="card" data-category="design">
+          <span class="tag">Design</span>
+          <h3>Poster in CSS</h3>
+          <p>Type-only poster built with gradients and clamp() sizes.</p>
+        </article>
+      </div>
+      <p class="count" id="count" aria-live="polite">Showing 6 of 6 projects</p>
+    </section>
+
+    <section id="skills" class="container section">
+      <h2>Skills</h2>
+      <p class="lead">What I’m comfortable with so far.</p>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS Grid &amp; Flexbox</li>
+        <li>Responsive design</li>
+        <li>JavaScript basics</li>
+        <li>Git</li>
+        <li>Tailwind (learning)</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2>Contact</h2>
+      <p class="lead">Send me a note. This form only checks your input in the browser.</p>
+
+      <form id="contact-form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" />
+          <p class="error" id="name-error" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" />
+          <p class="error" id="email-error" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+          <p class="error" id="message-error" role="alert"></p>
+        </div>
+        <button class="btn btn-primary submit" type="submit">Send message</button>
+        <p class="success" id="form-success" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made with HTML, CSS and a little JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
